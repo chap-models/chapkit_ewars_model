@@ -1,7 +1,7 @@
 # R-INLA is amd64-only.
 ARG BASE_PLATFORM=linux/amd64
 
-FROM --platform=${BASE_PLATFORM} ghcr.io/dhis2-chap/chapkit-r-inla:latest@sha256:850d3a26dc68efe389d867842160e567e5bce76595737089a2dcd55a52c13f2a
+FROM --platform=${BASE_PLATFORM} ghcr.io/dhis2-chap/chapkit-r-inla:latest@sha256:ff7a8369b94d135ae2283821e0c98d0aec5ddd4ce555a128ba0a832ddad54a9e
 
 ENV UV_PROJECT_ENVIRONMENT=/app/.venv
 
